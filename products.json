@@ -10,6 +10,23 @@
     "available": true,
     "featured": true,
     "new": true,
-    "images": ["images/products/evd-001.jpg"]
+    "images": [
+      "images/products/evd-001.jpg"
+    ]
+  },
+  {
+    "code": "EVD-002",
+    "name": "Parker Vector Fountain Pen Wine Red",
+    "type": "Pen",
+    "category": "Fountain",
+    "brand": "Parker",
+    "price": 7500,
+    "summary": "Parker Fountain Pen, Classic and Traditional ",
+    "available": true,
+    "featured": true,
+    "new": false,
+    "images": [
+      "images/products/IMG_20260918_092334.jpg"
+    ]
   }
 ]
