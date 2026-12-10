@@ -1,4 +1,4 @@
-// Turns a number like 20000 into "LKR 20,000"
+// Turns a number like 20000 into "LKR 20,000
 function formatPrice(amount) {
   return "LKR " + amount.toLocaleString("en-US");
 }
@@ -20,10 +20,17 @@ function productCard(product) {
   `;
 }
 
-// 1. Fetch products.json  2. Build a card for each product  3. Put them on the page
+// Puts cards for a list of products into the box with this id (if the page has it)
+function fill(id, items) {
+  const box = document.getElementById(id);
+  if (box) box.innerHTML = items.map(productCard).join("");
+}
+
+// 1. Fetch products.json  2. Fill whichever boxes this page has
 fetch("products.json")
   .then(response => response.json())
   .then(products => {
-    const list = document.getElementById("product-list");
-    list.innerHTML = products.map(productCard).join("");
+    fill("product-list", products);                          // Shop: all products
+    fill("featured-list", products.filter(p => p.featured)); // Home: Featured
+    fill("new-list", products.filter(p => p.new));           // Home: New arrivals
   });

@@ -76,3 +76,9 @@ p {
 
 .stock.in  { background: #e3f1e3; color: #2e6b2e; }
 .stock.out { background: #f6e1e1; color: #9b2c2c; }
+/* Section headings like "Featured" */
+h2 {
+  font-family: Georgia, serif;
+  color: #1f2a44;
+  padding: 0 20px;
+}
