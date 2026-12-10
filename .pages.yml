@@ -1,0 +1,52 @@
+media:
+  input: images/products
+  output: images/products
+
+content:
+  - name: products
+    label: Products
+    type: file
+    path: products.json
+    list: true
+    fields:
+      - name: code
+        label: Product code (e.g. EVD-002)
+        type: string
+        required: true
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: [Pen, Ink, Pencil]
+      - name: category
+        label: Pen type (pens only)
+        type: select
+        options:
+          values: [Fountain, Ballpoint, Gel, Calligraphy]
+      - name: brand
+        label: Brand
+        type: string
+      - name: price
+        label: Price (LKR, numbers only)
+        type: number
+        required: true
+      - name: summary
+        label: One-line description
+        type: string
+      - name: available
+        label: Available
+        type: boolean
+      - name: featured
+        label: Featured on home page
+        type: boolean
+      - name: new
+        label: New arrival
+        type: boolean
+      - name: images
+        label: Photos
+        type: image
+        list: true
