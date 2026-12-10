@@ -1,0 +1,15 @@
+[
+  {
+    "code": "EVD-001",
+    "name": "Cross Chrome ATX",
+    "type": "Pen",
+    "category": "Ballpoint",
+    "brand": "Cross",
+    "price": 20000,
+    "summary": "Genuine Cross ATX Silver Chrome Pen",
+    "available": true,
+    "featured": true,
+    "new": true,
+    "images": ["images/products/evd-001.jpg"]
+  }
+]
