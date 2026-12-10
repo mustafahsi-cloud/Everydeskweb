@@ -1,0 +1,33 @@
+/* Everydesk colours: deep ink blue, warm paper, gold accent */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf7f2;
+  color: #1f2a44;
+  line-height: 1.6;
+}
+
+nav {
+  background: #1f2a44;
+  padding: 14px 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+nav a:hover {
+  color: #c9a227;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1f2a44;
+  margin: 32px 20px 8px;
+}
+
+p {
+  margin: 0 20px;
+}
